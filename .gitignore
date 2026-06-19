@@ -12,3 +12,12 @@ env/
 .vscode/
 build/
 dist/
+
+# ML models and training datasets
+*.pt
+robot_primitives/cat2/
+robot_primitives/catnew/
+robot_primitives/dataset/
+robot_primitives/dataset_jpg/
+robot_primitives/dataset2/
+robot_primitives/dataset2_jpg/
